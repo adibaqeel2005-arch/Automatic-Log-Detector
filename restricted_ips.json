@@ -1,0 +1,6 @@
+{
+    "blacklist": [
+        {"ip": "10.0.0.5", "threat_level": "Critical"},
+        {"ip": "172.16.0.10", "threat_level": "High"}
+    ]
+}
